@@ -1,0 +1,6 @@
+#ifndef ISODD_H
+#defin IS_ODD_H
+
+int isODD(int n);
+
+#endif
